@@ -1,0 +1,11 @@
+# Core dependencies
+pyyaml>=6.0
+
+# Optional: OpenAI integration
+openai>=1.0.0
+
+# Optional: Anthropic Claude integration
+anthropic>=0.7.0
+
+# Optional: Local LLM integration
+# ollama-python>=0.1.0
